@@ -1,0 +1,165 @@
+name: PongPop
+options:
+  bundleIdPrefix: com.pongpop
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  xcodeVersion: "15.0"
+settings:
+  base:
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CLANG_ENABLE_OBJC_ARC: YES
+    CLANG_ENABLE_MODULES: YES
+    CLANG_WARN_DOCUMENTATION_COMMENTS: NO
+    GCC_WARN_64_TO_32_BIT_CONVERSION: NO
+    GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+  configs:
+    Debug:
+      GCC_PREPROCESSOR_DEFINITIONS:
+        - "DEBUG=1"
+        - "$(inherited)"
+      ENABLE_TESTABILITY: YES
+    Release:
+      GCC_PREPROCESSOR_DEFINITIONS:
+        - "$(inherited)"
+targets:
+  PongPopCore:
+    type: library.static
+    platform: macOS
+    sources:
+      - path: PongPopCore
+        excludes:
+          - "**/*.md"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pongpop.core
+        PRODUCT_NAME: PongPopCore
+        HEADER_SEARCH_PATHS:
+          - "$(SRCROOT)/PongPopCore/Game"
+          - "$(SRCROOT)/PongPopCore/Input"
+          - "$(SRCROOT)/PongPopCore/Audio"
+          - "$(SRCROOT)/PongPopCore/Services"
+        OTHER_LDFLAGS:
+          - "-framework"
+          - "Foundation"
+          - "-framework"
+          - "CoreGraphics"
+  PongPop:
+    type: application
+    platform: macOS
+    sources:
+      - path: PongPop
+        excludes:
+          - "Resources/Info.plist"
+          - "Resources/PongPop.entitlements"
+    dependencies:
+      - target: PongPopCore
+      - sdk: AppKit.framework
+      - sdk: QuartzCore.framework
+      - sdk: AVFoundation.framework
+      - sdk: Vision.framework
+      - sdk: CoreMedia.framework
+      - sdk: CoreVideo.framework
+      - sdk: CoreGraphics.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pongpop.game
+        PRODUCT_NAME: PongPop
+        INFOPLIST_FILE: PongPop/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: PongPop/Resources/PongPop.entitlements
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        ENABLE_HARDENED_RUNTIME: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        HEADER_SEARCH_PATHS:
+          - "$(SRCROOT)/PongPopCore/Game"
+          - "$(SRCROOT)/PongPopCore/Input"
+          - "$(SRCROOT)/PongPopCore/Audio"
+          - "$(SRCROOT)/PongPopCore/Services"
+        OTHER_LDFLAGS:
+          - "-ObjC"
+      configs:
+        # Release ships with only the sandbox + camera entitlements declared in
+        # PongPop.entitlements; get-task-allow is Debug-only (for hosted tests).
+        Release:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: "NO"
+  PongPopTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: PongPopTests
+    dependencies:
+      - target: PongPopCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pongpop.tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        HEADER_SEARCH_PATHS:
+          - "$(SRCROOT)/PongPopCore/Game"
+          - "$(SRCROOT)/PongPopCore/Input"
+          - "$(SRCROOT)/PongPopCore/Audio"
+          - "$(SRCROOT)/PongPopCore/Services"
+        OTHER_LDFLAGS:
+          - "-ObjC"
+  PongPopAppTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: PongPopAppTests
+    dependencies:
+      - target: PongPop
+      - sdk: Security.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pongpop.apptests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/PongPop.app/Contents/MacOS/PongPop"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        HEADER_SEARCH_PATHS:
+          - "$(SRCROOT)/PongPopCore/Game"
+          - "$(SRCROOT)/PongPopCore/Input"
+          - "$(SRCROOT)/PongPopCore/Audio"
+          - "$(SRCROOT)/PongPopCore/Services"
+          - "$(SRCROOT)/PongPop/App"
+          - "$(SRCROOT)/PongPop/UI"
+          - "$(SRCROOT)/PongPop/Game"
+          - "$(SRCROOT)/PongPop/Input"
+          - "$(SRCROOT)/PongPop/Audio"
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
+          - "@loader_path/../Frameworks"
+        OTHER_LDFLAGS:
+          - "-ObjC"
+schemes:
+  PongPop:
+    build:
+      targets:
+        PongPopCore: all
+        PongPop: all
+        PongPopTests: [test]
+        PongPopAppTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      # Keeps hosted UI tests deterministic and avoids any macOS camera TCC
+      # prompt: PPCameraHandTracker swaps in its synthetic fingertip generator.
+      commandLineArguments:
+        "-PPSimulateCamera YES": true
+      targets:
+        - PongPopTests
+        - PongPopAppTests
+    archive:
+      config: Release

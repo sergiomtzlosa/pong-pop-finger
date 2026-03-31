@@ -1,0 +1,91 @@
+#import <Foundation/Foundation.h>
+
+/// Shared logical arena and gameplay geometry constants. All values are in the
+/// 1280x720 logical coordinate space (origin bottom-left).
+#define PP_WORLD_W 1280.0
+#define PP_WORLD_H 720.0
+
+#define PP_FIELD_LEFT 48.0
+#define PP_FIELD_RIGHT 1232.0
+#define PP_FIELD_TOP 684.0
+#define PP_FIELD_BOTTOM 36.0
+
+#define PP_BALL_RADIUS 11.0
+#define PP_MAX_BALLS 4
+#define PP_MAX_BRICKS 60
+#define PP_MAX_PICKUPS 4
+#define PP_MAX_EVENTS 160
+
+// Classic Pong / Blitz paddles
+#define PP_PONG_PADDLE_W 20.0
+#define PP_PONG_PADDLE_H 130.0
+#define PP_PONG_PADDLE_X_LEFT 88.0
+#define PP_PONG_PADDLE_X_RIGHT 1192.0
+#define PP_PONG_PADDLE_MIN_Y (PP_FIELD_BOTTOM + PP_PONG_PADDLE_H * 0.5)
+#define PP_PONG_PADDLE_MAX_Y (PP_FIELD_TOP - PP_PONG_PADDLE_H * 0.5)
+
+#define PP_SIDE_MISS_LEFT 20.0
+#define PP_SIDE_MISS_RIGHT 1260.0
+#define PP_BLITZ_RIGHT_WALL (PP_FIELD_RIGHT)
+
+// Brick Breaker
+#define PP_BREAKOUT_PADDLE_W 170.0
+#define PP_BREAKOUT_PADDLE_H 20.0
+#define PP_BREAKOUT_PADDLE_Y 82.0
+#define PP_BREAKOUT_MIN_X (PP_FIELD_LEFT + PP_BREAKOUT_PADDLE_W * 0.5)
+#define PP_BREAKOUT_MAX_X (PP_FIELD_RIGHT - PP_BREAKOUT_PADDLE_W * 0.5)
+#define PP_BREAKOUT_MISS_Y 20.0
+#define PP_BREAKOUT_COLS 10
+#define PP_BREAKOUT_ROWS 6
+#define PP_BREAKOUT_BRICK_LEFT 80.0
+#define PP_BREAKOUT_BRICK_TOP 652.0
+#define PP_BREAKOUT_BRICK_W 104.8
+#define PP_BREAKOUT_BRICK_H 28.0
+#define PP_BREAKOUT_BRICK_GAP_X 8.0
+#define PP_BREAKOUT_BRICK_GAP_Y 10.0
+
+// Blitz wall targets
+#define PP_BLITZ_TARGET_COUNT 3
+#define PP_BLITZ_TARGET_SLOTS 5
+#define PP_BLITZ_TARGET_HALF_HEIGHT 46.0
+#define PP_BLITZ_TARGET_MIN_CENTER 141.0
+#define PP_BLITZ_TARGET_SPACING 109.6
+
+// Simulation and tuning
+#define PP_FIXED_DT (1.0 / 120.0)
+#define PP_CLASSIC_WIN_SCORE 7
+#define PP_BLITZ_DURATION 60.0
+#define PP_BLITZ_MISS_PENALTY 3.0
+#define PP_BREAKOUT_LIVES 3
+#define PP_BREAKOUT_LEVELS 3
+
+#define PP_CLASSIC_BALL_SPEED 560.0
+#define PP_CLASSIC_BALL_SPEED_MAX 1300.0
+#define PP_CLASSIC_SPEEDUP 1.04
+#define PP_BREAKOUT_BALL_SPEED 540.0
+#define PP_BREAKOUT_BALL_SPEED_MAX 1100.0
+#define PP_BREAKOUT_SPEEDUP 1.025
+
+#define PP_PADDLE_KEYBOARD_SPEED 1200.0
+#define PP_PADDLE_POINTER_SPEED 2600.0
+#define PP_BREAKOUT_KEYBOARD_SPEED 1400.0
+#define PP_BREAKOUT_POINTER_SPEED 2800.0
+
+#define PP_MAX_BOUNCE_ANGLE (M_PI / 3.0) // 60 degrees
+#define PP_WIDE_SECONDS 12.0
+#define PP_WIDE_SCALE 1.6
+#define PP_PICKUP_FALL_SPEED 220.0
+#define PP_PICKUP_W 46.0
+#define PP_PICKUP_H 20.0
+#define PP_WIDE_DROP_CHANCE 0.12
+#define PP_MULTI_DROP_CHANCE 0.08
+
+#define PP_READY_DURATION 1.2
+#define PP_TRANSITION_DURATION 0.55
+#define PP_BREAKOUT_AUTOLAUNCH_DELAY 2.0
+#define PP_BREAKOUT_LEVEL_CLEAR_TRANSITION 1.1
+#define PP_BREAKOUT_LIFE_LOST_TRANSITION 0.6
+
+static inline double PPClamp(double v, double lo, double hi) {
+    return v < lo ? lo : (v > hi ? hi : v);
+}

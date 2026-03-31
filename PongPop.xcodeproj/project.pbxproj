@@ -1,0 +1,1124 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01125D22F8E05DA108C38317 /* PPCameraSetupViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = D0DC5666B49FA1D55F2BD11E /* PPCameraSetupViewController.m */; };
+		0858A7480275A76E635EAB7D /* PPDebugSnapshotter.m in Sources */ = {isa = PBXBuildFile; fileRef = FDFC7F3DB1278033DF6A2018 /* PPDebugSnapshotter.m */; };
+		09E4B5092279EE78D61D38AD /* PPAudioCore.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = E07E524D840CD169082A8A0E /* PPAudioCore.h */; };
+		0CA53C27DC70454C0917DA88 /* PPGameTypes.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = A59EB3D753B3B65819714E03 /* PPGameTypes.h */; };
+		121AD38E291D017B4E3F34DB /* PPBreakoutSessionTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 29C358B9A531F9D58FBC02C6 /* PPBreakoutSessionTests.m */; };
+		142BAE9F93F0410C27A29349 /* PPHowToViewControllerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 131FB1A167C1CB810C8F3A7B /* PPHowToViewControllerTests.m */; };
+		15F7007D8D699E6A0F233A41 /* PPAppStore.m in Sources */ = {isa = PBXBuildFile; fileRef = CFF0EC576EC2DA781A52A8B7 /* PPAppStore.m */; };
+		1A4ED1DE56F356665F4D80EA /* PPAppShellTests.m in Sources */ = {isa = PBXBuildFile; fileRef = A01D43EC76C50508E63EDF52 /* PPAppShellTests.m */; };
+		1C3B6866C297838DC1568E0F /* PPCameraHandTracker.m in Sources */ = {isa = PBXBuildFile; fileRef = 73FFB2F894BEF0057F3C8B0B /* PPCameraHandTracker.m */; };
+		1D1E212F7597AC5BF123CB46 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 49060FBB6205DFF66457D264 /* Assets.xcassets */; };
+		1E40D704DBB8BC8DB326F587 /* PPSmokeTests.m in Sources */ = {isa = PBXBuildFile; fileRef = D7A43181BD5BB9C868FC5932 /* PPSmokeTests.m */; };
+		202F29D459EBAA3DECEFA9A2 /* PPSmokeAppTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 86BD7D2A5AB2AF1AB7C9C1FC /* PPSmokeAppTests.m */; };
+		213F38A4B89F670F1738EFA3 /* PPHighScoresViewControllerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = A134F8B0C40D5CC62AAE1061 /* PPHighScoresViewControllerTests.m */; };
+		215FBECB1D58C0A852593036 /* PPRootViewControllerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = A4BA155DD90A672C51907CCB /* PPRootViewControllerTests.m */; };
+		2B2F872B2B492DA0FC055F81 /* PPHomeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C56119F5A6E113CB1B2506E2 /* PPHomeViewController.m */; };
+		2D9A17E2FBDF8A2B7FE056D2 /* PPAudioCore.m in Sources */ = {isa = PBXBuildFile; fileRef = E59E392A8026967522917043 /* PPAudioCore.m */; };
+		2F0A6F1075285FE4B7D8C4F0 /* PPBlitzSessionTests.m in Sources */ = {isa = PBXBuildFile; fileRef = A220E3DA953ABFD548B09128 /* PPBlitzSessionTests.m */; };
+		31641D255E92E70D2E0988A9 /* PPTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = B434F73EA30F8CB7EFD51614 /* PPTheme.m */; };
+		33AAA400CFD826163BFD154D /* PPAppStoreTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 42ED7437119EC104F6EFDF48 /* PPAppStoreTests.m */; };
+		37E5A034AAEC3619BD5B3BF2 /* libPongPopCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CFDE666ABB0B380626A8F44A /* libPongPopCore.a */; };
+		40CAA7AAB775AE798E4178F8 /* PPCameraSetupViewControllerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = F1ACCBF8E28F94A0B21B7C53 /* PPCameraSetupViewControllerTests.m */; };
+		42CF8ECD0E3389A93129C302 /* PPAudioCoreTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 9594FEABEFABC3FB5EF4619E /* PPAudioCoreTests.m */; };
+		4A9CCFE5F80CBEB6BB705503 /* PPViewport.m in Sources */ = {isa = PBXBuildFile; fileRef = 4805FB704286C1B437D62A2A /* PPViewport.m */; };
+		4B41A3AA77ECC7AECD983311 /* PPInputMath.m in Sources */ = {isa = PBXBuildFile; fileRef = B9F059752FC191F0C6A8B6FF /* PPInputMath.m */; };
+		4B6D0637A2FF17FD7094FE63 /* PPInputMath.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 713E9479198D7D13245CDDB2 /* PPInputMath.h */; };
+		4E2108AE5ED9F09D8CFE2944 /* PPClassicSessionTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 8A2E7E29987672152A86E1DA /* PPClassicSessionTests.m */; };
+		4E2903A86446A729C533E913 /* PPScrollPage.m in Sources */ = {isa = PBXBuildFile; fileRef = 01C272EE680D70A922962DEC /* PPScrollPage.m */; };
+		5490EB91CBE09B57CCC3E617 /* PPGameView.m in Sources */ = {isa = PBXBuildFile; fileRef = B0155CF6983581A795A1E3B6 /* PPGameView.m */; };
+		5AA94D2A495B00FEDF776FDE /* PPHomeViewControllerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 775B76FE3E5104E687C48473 /* PPHomeViewControllerTests.m */; };
+		5CBE24D910B9C9C8E7BF1AC4 /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EA11B8C003D938063D4F35E /* CoreMedia.framework */; };
+		6580C3B953AB53B112B76B5D /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA0722ECC1AF846CC0D3D79A /* AppKit.framework */; };
+		6884C75CAE996A2B799AF135 /* PPSettingsViewControllerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 1BB6C935E82C368084D72699 /* PPSettingsViewControllerTests.m */; };
+		6ACC2E3408DBBE93DFD5480F /* PPGameViewControllerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 767F6D6B2B2E35DFEA05AE8A /* PPGameViewControllerTests.m */; };
+		7BC15DB3CFA948B2AB0B707E /* PPAppTestSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 65B13E3DCAA3345DBC3ADA77 /* PPAppTestSupport.m */; };
+		7E656ECDE2B3A9340FC57DD1 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EDCCA6DAD3C5C5BC39EC9C54 /* QuartzCore.framework */; };
+		8914D83AB89821ABEABB744D /* PPBreakoutRulesTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 51BA1690B1D227E2F6B709D1 /* PPBreakoutRulesTests.m */; };
+		8992973A1190A7F4E4026555 /* PPMainWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2BC4CCA00EF3B7E3D1516AFC /* PPMainWindowController.m */; };
+		8CAB94733646F04244417642 /* libPongPopCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CFDE666ABB0B380626A8F44A /* libPongPopCore.a */; };
+		8FEA70D7E8317053EFBBC4C1 /* PPGameChrome.m in Sources */ = {isa = PBXBuildFile; fileRef = E6C40BB677DFFDDB483A5E4A /* PPGameChrome.m */; };
+		904A5520243C72F68BF48992 /* PPMainMenu.m in Sources */ = {isa = PBXBuildFile; fileRef = 99C7870CA2DB310EDCF7B4A0 /* PPMainMenu.m */; };
+		95098F034C8C3FA6C51D5724 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 197391537721624F15AED783 /* AVFoundation.framework */; };
+		98E9FFD3E8604999763D2943 /* PPSettingsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 90AB5B10F3997FC4FE20213D /* PPSettingsViewController.m */; };
+		9BD5C99994DF108820B7B02D /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D6FE4B1942C360BDC1A1359B /* Vision.framework */; };
+		9FC232ED7103DE087DC4A76D /* PPAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 837FA2B1D8E586E519D8A362 /* PPAppDelegate.m */; };
+		A9E65A35125B6EAE45A0FB33 /* PPGameSession.m in Sources */ = {isa = PBXBuildFile; fileRef = 8803F8A5D2A14E2F3CC96625 /* PPGameSession.m */; };
+		AB22C9A30154CD59009B4E44 /* PPControls.m in Sources */ = {isa = PBXBuildFile; fileRef = E96818FD7A13E3EEC8874ED8 /* PPControls.m */; };
+		ABE66B8626B35DDD4A96754D /* PPHowToViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 1207BA9A4201798B1995AC0B /* PPHowToViewController.m */; };
+		ADB3622333F29563C111B8BC /* PPGameViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 05B80610403E18121DADB956 /* PPGameViewController.m */; };
+		B76FE1A735F6C004BE8D4F1E /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C35C5616A7E0817A3483DC61 /* main.m */; };
+		BAE4E04BF0762094DFC77C81 /* PPHighScoresViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 81291AAAD63EFED91E28C625 /* PPHighScoresViewController.m */; };
+		BE481E778788D098CCEC9119 /* PPViewport.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = B2DFE36DC58831AEABDE34E4 /* PPViewport.h */; };
+		C3B4608D3858291E28CB658C /* PPSessionCoreTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 902C9E5BEEE7EFE9404964C3 /* PPSessionCoreTests.m */; };
+		C682825C6AC8C77063E5A062 /* PPViewportTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 01685E93B1109DC7956BE752 /* PPViewportTests.m */; };
+		C7846D05195145D9B7F023A4 /* PPGameSession.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = C2CDDD8AE6885A97ABA5B802 /* PPGameSession.h */; };
+		D6CD165EBB87F782CB7E6428 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 92992E371C7BDE3686A339A6 /* CoreGraphics.framework */; };
+		D9AD78CC3D573AB5EEB07B37 /* PPAudioEngine.m in Sources */ = {isa = PBXBuildFile; fileRef = 49E4E511AE45F8ECA32C42B4 /* PPAudioEngine.m */; };
+		DBEBD1C21E648B0DC7933716 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 547A90E4B4FC28D06A4E4157 /* Security.framework */; };
+		DC12E91FF03B8A808346148E /* PPTuning.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = C10B3D3F235379AB30C46024 /* PPTuning.h */; };
+		E0757B15C5E22D6C67CCC7BA /* PPGameRenderer.m in Sources */ = {isa = PBXBuildFile; fileRef = C280BE8761E7CDDB428F535D /* PPGameRenderer.m */; };
+		E14D7EF37E0AB86708A31BA2 /* PPAppStore.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 850DD536005579192F94420A /* PPAppStore.h */; };
+		EA5CC33FAD84B57732E210A7 /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E500ACBB716CEFC4B0A30842 /* CoreVideo.framework */; };
+		ECB2AF8248CB46BA86627265 /* PPInputManager.m in Sources */ = {isa = PBXBuildFile; fileRef = BA63888E6CE4453D567DA3F4 /* PPInputManager.m */; };
+		F4E7C7B0EDE5CD4D27B4CCC7 /* PPRootViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5CFFFA58AC63A1A807CC5544 /* PPRootViewController.m */; };
+		F595D317617BD255BCBD9B48 /* PPInputMathTests.m in Sources */ = {isa = PBXBuildFile; fileRef = FD53424C94C7A19C25669E36 /* PPInputMathTests.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		74D072F5C5A677031C0BF3EC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E972ED2A8116482BF9C7931A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 600040FB6D19BABC103B7BDD;
+			remoteInfo = PongPop;
+		};
+		962D7EFCC01A97DBA06BB867 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E972ED2A8116482BF9C7931A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 143595704E1E97885179A958;
+			remoteInfo = PongPopCore;
+		};
+		DE69AEE81B6C6D93EDB61AC5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E972ED2A8116482BF9C7931A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 143595704E1E97885179A958;
+			remoteInfo = PongPopCore;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		84F7DEFC2C7C87DF91B18370 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "include/$(PRODUCT_NAME)";
+			dstSubfolderSpec = 16;
+			files = (
+				E14D7EF37E0AB86708A31BA2 /* PPAppStore.h in CopyFiles */,
+				09E4B5092279EE78D61D38AD /* PPAudioCore.h in CopyFiles */,
+				C7846D05195145D9B7F023A4 /* PPGameSession.h in CopyFiles */,
+				0CA53C27DC70454C0917DA88 /* PPGameTypes.h in CopyFiles */,
+				4B6D0637A2FF17FD7094FE63 /* PPInputMath.h in CopyFiles */,
+				DC12E91FF03B8A808346148E /* PPTuning.h in CopyFiles */,
+				BE481E778788D098CCEC9119 /* PPViewport.h in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01685E93B1109DC7956BE752 /* PPViewportTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPViewportTests.m; sourceTree = "<group>"; };
+		01C272EE680D70A922962DEC /* PPScrollPage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPScrollPage.m; sourceTree = "<group>"; };
+		05B80610403E18121DADB956 /* PPGameViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPGameViewController.m; sourceTree = "<group>"; };
+		10C5254CC68AA7106ED574D7 /* PongPopTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PongPopTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1207BA9A4201798B1995AC0B /* PPHowToViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPHowToViewController.m; sourceTree = "<group>"; };
+		131FB1A167C1CB810C8F3A7B /* PPHowToViewControllerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPHowToViewControllerTests.m; sourceTree = "<group>"; };
+		197391537721624F15AED783 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		1BB6C935E82C368084D72699 /* PPSettingsViewControllerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPSettingsViewControllerTests.m; sourceTree = "<group>"; };
+		1E1729984F27F6D6ECF39889 /* PPDebugSnapshotter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPDebugSnapshotter.h; sourceTree = "<group>"; };
+		2254E5EED783F455F103E3DB /* PPHowToViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPHowToViewController.h; sourceTree = "<group>"; };
+		29C358B9A531F9D58FBC02C6 /* PPBreakoutSessionTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPBreakoutSessionTests.m; sourceTree = "<group>"; };
+		2BC4CCA00EF3B7E3D1516AFC /* PPMainWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPMainWindowController.m; sourceTree = "<group>"; };
+		2E3E19E00E27828B8CA37FE5 /* PPHighScoresViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPHighScoresViewController.h; sourceTree = "<group>"; };
+		3DED25AF33AFBAE7BEFF928E /* PPAppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPAppDelegate.h; sourceTree = "<group>"; };
+		3EA11B8C003D938063D4F35E /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
+		3FA004D03ED208B02B6896D8 /* PPInputManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPInputManager.h; sourceTree = "<group>"; };
+		41D0198D087B2EB890513FA6 /* PPRootViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPRootViewController.h; sourceTree = "<group>"; };
+		42ED7437119EC104F6EFDF48 /* PPAppStoreTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPAppStoreTests.m; sourceTree = "<group>"; };
+		437A844DB4696FF68A165602 /* PPHomeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPHomeViewController.h; sourceTree = "<group>"; };
+		4805FB704286C1B437D62A2A /* PPViewport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPViewport.m; sourceTree = "<group>"; };
+		49060FBB6205DFF66457D264 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		498EE51DB4A2CBAE4FD56FC9 /* PPMainMenu.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPMainMenu.h; sourceTree = "<group>"; };
+		49E4E511AE45F8ECA32C42B4 /* PPAudioEngine.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPAudioEngine.m; sourceTree = "<group>"; };
+		51BA1690B1D227E2F6B709D1 /* PPBreakoutRulesTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPBreakoutRulesTests.m; sourceTree = "<group>"; };
+		547A90E4B4FC28D06A4E4157 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		5CFFFA58AC63A1A807CC5544 /* PPRootViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPRootViewController.m; sourceTree = "<group>"; };
+		613743118E50CE64C69FAA0C /* PPControls.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPControls.h; sourceTree = "<group>"; };
+		65B13E3DCAA3345DBC3ADA77 /* PPAppTestSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPAppTestSupport.m; sourceTree = "<group>"; };
+		713E9479198D7D13245CDDB2 /* PPInputMath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPInputMath.h; sourceTree = "<group>"; };
+		7147CE5BDB737BBB0175560E /* PPSettingsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPSettingsViewController.h; sourceTree = "<group>"; };
+		73FFB2F894BEF0057F3C8B0B /* PPCameraHandTracker.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPCameraHandTracker.m; sourceTree = "<group>"; };
+		767F6D6B2B2E35DFEA05AE8A /* PPGameViewControllerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPGameViewControllerTests.m; sourceTree = "<group>"; };
+		775B76FE3E5104E687C48473 /* PPHomeViewControllerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPHomeViewControllerTests.m; sourceTree = "<group>"; };
+		81291AAAD63EFED91E28C625 /* PPHighScoresViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPHighScoresViewController.m; sourceTree = "<group>"; };
+		82BDC264224148E3236D02B8 /* PPAudioEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPAudioEngine.h; sourceTree = "<group>"; };
+		837FA2B1D8E586E519D8A362 /* PPAppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPAppDelegate.m; sourceTree = "<group>"; };
+		850DD536005579192F94420A /* PPAppStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPAppStore.h; sourceTree = "<group>"; };
+		86BD7D2A5AB2AF1AB7C9C1FC /* PPSmokeAppTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPSmokeAppTests.m; sourceTree = "<group>"; };
+		87B19169FCD8DA5EDE8897C8 /* PPCameraHandTracker.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPCameraHandTracker.h; sourceTree = "<group>"; };
+		8803F8A5D2A14E2F3CC96625 /* PPGameSession.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPGameSession.m; sourceTree = "<group>"; };
+		8822854D55E0F3E8739F537F /* PongPop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PongPop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A2E7E29987672152A86E1DA /* PPClassicSessionTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPClassicSessionTests.m; sourceTree = "<group>"; };
+		8E8DC23F871437D07ADE91DC /* PPScrollPage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPScrollPage.h; sourceTree = "<group>"; };
+		902C9E5BEEE7EFE9404964C3 /* PPSessionCoreTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPSessionCoreTests.m; sourceTree = "<group>"; };
+		90AB5B10F3997FC4FE20213D /* PPSettingsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPSettingsViewController.m; sourceTree = "<group>"; };
+		92992E371C7BDE3686A339A6 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		94CAC1D756B6673DE05F8A31 /* PPTheme.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPTheme.h; sourceTree = "<group>"; };
+		9594FEABEFABC3FB5EF4619E /* PPAudioCoreTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPAudioCoreTests.m; sourceTree = "<group>"; };
+		9645F31CD7DB3CA5886F5683 /* PPGameViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPGameViewController.h; sourceTree = "<group>"; };
+		99C7870CA2DB310EDCF7B4A0 /* PPMainMenu.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPMainMenu.m; sourceTree = "<group>"; };
+		9BA0F20ED343CA4E112BB6D5 /* PPGameChrome.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPGameChrome.h; sourceTree = "<group>"; };
+		A01D43EC76C50508E63EDF52 /* PPAppShellTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPAppShellTests.m; sourceTree = "<group>"; };
+		A134F8B0C40D5CC62AAE1061 /* PPHighScoresViewControllerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPHighScoresViewControllerTests.m; sourceTree = "<group>"; };
+		A220E3DA953ABFD548B09128 /* PPBlitzSessionTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPBlitzSessionTests.m; sourceTree = "<group>"; };
+		A4BA155DD90A672C51907CCB /* PPRootViewControllerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPRootViewControllerTests.m; sourceTree = "<group>"; };
+		A59EB3D753B3B65819714E03 /* PPGameTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPGameTypes.h; sourceTree = "<group>"; };
+		AD37B75BB60132245EFA99D3 /* PPMainWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPMainWindowController.h; sourceTree = "<group>"; };
+		B0155CF6983581A795A1E3B6 /* PPGameView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPGameView.m; sourceTree = "<group>"; };
+		B2DFE36DC58831AEABDE34E4 /* PPViewport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPViewport.h; sourceTree = "<group>"; };
+		B434F73EA30F8CB7EFD51614 /* PPTheme.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPTheme.m; sourceTree = "<group>"; };
+		B9F059752FC191F0C6A8B6FF /* PPInputMath.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPInputMath.m; sourceTree = "<group>"; };
+		BA63888E6CE4453D567DA3F4 /* PPInputManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPInputManager.m; sourceTree = "<group>"; };
+		C10B3D3F235379AB30C46024 /* PPTuning.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPTuning.h; sourceTree = "<group>"; };
+		C1D3023A0A331D24BEB1600B /* PPGameView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPGameView.h; sourceTree = "<group>"; };
+		C280BE8761E7CDDB428F535D /* PPGameRenderer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPGameRenderer.m; sourceTree = "<group>"; };
+		C2CDDD8AE6885A97ABA5B802 /* PPGameSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPGameSession.h; sourceTree = "<group>"; };
+		C35C5616A7E0817A3483DC61 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		C56119F5A6E113CB1B2506E2 /* PPHomeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPHomeViewController.m; sourceTree = "<group>"; };
+		CFDE666ABB0B380626A8F44A /* libPongPopCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libPongPopCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		CFF0EC576EC2DA781A52A8B7 /* PPAppStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPAppStore.m; sourceTree = "<group>"; };
+		D0DC5666B49FA1D55F2BD11E /* PPCameraSetupViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPCameraSetupViewController.m; sourceTree = "<group>"; };
+		D6FE4B1942C360BDC1A1359B /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
+		D7A43181BD5BB9C868FC5932 /* PPSmokeTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPSmokeTests.m; sourceTree = "<group>"; };
+		DA0722ECC1AF846CC0D3D79A /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		DE14840FA504853238D68F23 /* PongPopAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PongPopAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEF6A8068D403573F38E6523 /* PPGameSessionTestSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPGameSessionTestSupport.h; sourceTree = "<group>"; };
+		E07E524D840CD169082A8A0E /* PPAudioCore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPAudioCore.h; sourceTree = "<group>"; };
+		E500ACBB716CEFC4B0A30842 /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = System/Library/Frameworks/CoreVideo.framework; sourceTree = SDKROOT; };
+		E59E392A8026967522917043 /* PPAudioCore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPAudioCore.m; sourceTree = "<group>"; };
+		E6C40BB677DFFDDB483A5E4A /* PPGameChrome.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPGameChrome.m; sourceTree = "<group>"; };
+		E96818FD7A13E3EEC8874ED8 /* PPControls.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPControls.m; sourceTree = "<group>"; };
+		ED510630D33877ABDF8F10B4 /* PPGameRenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPGameRenderer.h; sourceTree = "<group>"; };
+		EDCCA6DAD3C5C5BC39EC9C54 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		F1ACCBF8E28F94A0B21B7C53 /* PPCameraSetupViewControllerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPCameraSetupViewControllerTests.m; sourceTree = "<group>"; };
+		F5965B084A2C4321B0EBA56F /* PPCameraSetupViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPCameraSetupViewController.h; sourceTree = "<group>"; };
+		F7C68F00C9311BB3B3204902 /* PPAppTestSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PPAppTestSupport.h; sourceTree = "<group>"; };
+		FD53424C94C7A19C25669E36 /* PPInputMathTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPInputMathTests.m; sourceTree = "<group>"; };
+		FDFC7F3DB1278033DF6A2018 /* PPDebugSnapshotter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PPDebugSnapshotter.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		052297F1E416A9477EE524D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8CAB94733646F04244417642 /* libPongPopCore.a in Frameworks */,
+				6580C3B953AB53B112B76B5D /* AppKit.framework in Frameworks */,
+				7E656ECDE2B3A9340FC57DD1 /* QuartzCore.framework in Frameworks */,
+				95098F034C8C3FA6C51D5724 /* AVFoundation.framework in Frameworks */,
+				9BD5C99994DF108820B7B02D /* Vision.framework in Frameworks */,
+				5CBE24D910B9C9C8E7BF1AC4 /* CoreMedia.framework in Frameworks */,
+				EA5CC33FAD84B57732E210A7 /* CoreVideo.framework in Frameworks */,
+				D6CD165EBB87F782CB7E6428 /* CoreGraphics.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1604485BA0572183675894C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37E5A034AAEC3619BD5B3BF2 /* libPongPopCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8441D22A3928AAA79CC50F80 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DBEBD1C21E648B0DC7933716 /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		178EE805C36655DCBFB61145 = {
+			isa = PBXGroup;
+			children = (
+				C1ECC754754F3D1970FE1B92 /* PongPop */,
+				341B2F6F873D83D128799F77 /* PongPopAppTests */,
+				2C4829831E1510A0F614D73A /* PongPopCore */,
+				FA99B98F9D091935A8B58FEB /* PongPopTests */,
+				7BC3C3B45297FEC5058E4D8C /* Frameworks */,
+				9A35136EC037D932CE052567 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2C4829831E1510A0F614D73A /* PongPopCore */ = {
+			isa = PBXGroup;
+			children = (
+				D5B521616B5A24C3B13E54B2 /* Audio */,
+				BC6C4EE5E2E5A582518D6230 /* Game */,
+				2F2921E732CD096C59D10EB5 /* Input */,
+				7792AA374058D64D9B5F45E8 /* Services */,
+			);
+			path = PongPopCore;
+			sourceTree = "<group>";
+		};
+		2C68F920354EDCCC4B144A6C /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				82BDC264224148E3236D02B8 /* PPAudioEngine.h */,
+				49E4E511AE45F8ECA32C42B4 /* PPAudioEngine.m */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		2F2921E732CD096C59D10EB5 /* Input */ = {
+			isa = PBXGroup;
+			children = (
+				713E9479198D7D13245CDDB2 /* PPInputMath.h */,
+				B9F059752FC191F0C6A8B6FF /* PPInputMath.m */,
+				B2DFE36DC58831AEABDE34E4 /* PPViewport.h */,
+				4805FB704286C1B437D62A2A /* PPViewport.m */,
+			);
+			path = Input;
+			sourceTree = "<group>";
+		};
+		341B2F6F873D83D128799F77 /* PongPopAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				A01D43EC76C50508E63EDF52 /* PPAppShellTests.m */,
+				F7C68F00C9311BB3B3204902 /* PPAppTestSupport.h */,
+				65B13E3DCAA3345DBC3ADA77 /* PPAppTestSupport.m */,
+				F1ACCBF8E28F94A0B21B7C53 /* PPCameraSetupViewControllerTests.m */,
+				767F6D6B2B2E35DFEA05AE8A /* PPGameViewControllerTests.m */,
+				A134F8B0C40D5CC62AAE1061 /* PPHighScoresViewControllerTests.m */,
+				775B76FE3E5104E687C48473 /* PPHomeViewControllerTests.m */,
+				131FB1A167C1CB810C8F3A7B /* PPHowToViewControllerTests.m */,
+				A4BA155DD90A672C51907CCB /* PPRootViewControllerTests.m */,
+				1BB6C935E82C368084D72699 /* PPSettingsViewControllerTests.m */,
+				86BD7D2A5AB2AF1AB7C9C1FC /* PPSmokeAppTests.m */,
+			);
+			path = PongPopAppTests;
+			sourceTree = "<group>";
+		};
+		6AB3DD87AFE2BC609DC19B95 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C35C5616A7E0817A3483DC61 /* main.m */,
+				3DED25AF33AFBAE7BEFF928E /* PPAppDelegate.h */,
+				837FA2B1D8E586E519D8A362 /* PPAppDelegate.m */,
+				1E1729984F27F6D6ECF39889 /* PPDebugSnapshotter.h */,
+				FDFC7F3DB1278033DF6A2018 /* PPDebugSnapshotter.m */,
+				498EE51DB4A2CBAE4FD56FC9 /* PPMainMenu.h */,
+				99C7870CA2DB310EDCF7B4A0 /* PPMainMenu.m */,
+				AD37B75BB60132245EFA99D3 /* PPMainWindowController.h */,
+				2BC4CCA00EF3B7E3D1516AFC /* PPMainWindowController.m */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7792AA374058D64D9B5F45E8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				850DD536005579192F94420A /* PPAppStore.h */,
+				CFF0EC576EC2DA781A52A8B7 /* PPAppStore.m */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7BC3C3B45297FEC5058E4D8C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DA0722ECC1AF846CC0D3D79A /* AppKit.framework */,
+				197391537721624F15AED783 /* AVFoundation.framework */,
+				92992E371C7BDE3686A339A6 /* CoreGraphics.framework */,
+				3EA11B8C003D938063D4F35E /* CoreMedia.framework */,
+				E500ACBB716CEFC4B0A30842 /* CoreVideo.framework */,
+				EDCCA6DAD3C5C5BC39EC9C54 /* QuartzCore.framework */,
+				547A90E4B4FC28D06A4E4157 /* Security.framework */,
+				D6FE4B1942C360BDC1A1359B /* Vision.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8D9AEBD38ED50B2F79834BAA /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				F5965B084A2C4321B0EBA56F /* PPCameraSetupViewController.h */,
+				D0DC5666B49FA1D55F2BD11E /* PPCameraSetupViewController.m */,
+				613743118E50CE64C69FAA0C /* PPControls.h */,
+				E96818FD7A13E3EEC8874ED8 /* PPControls.m */,
+				9BA0F20ED343CA4E112BB6D5 /* PPGameChrome.h */,
+				E6C40BB677DFFDDB483A5E4A /* PPGameChrome.m */,
+				2E3E19E00E27828B8CA37FE5 /* PPHighScoresViewController.h */,
+				81291AAAD63EFED91E28C625 /* PPHighScoresViewController.m */,
+				437A844DB4696FF68A165602 /* PPHomeViewController.h */,
+				C56119F5A6E113CB1B2506E2 /* PPHomeViewController.m */,
+				2254E5EED783F455F103E3DB /* PPHowToViewController.h */,
+				1207BA9A4201798B1995AC0B /* PPHowToViewController.m */,
+				41D0198D087B2EB890513FA6 /* PPRootViewController.h */,
+				5CFFFA58AC63A1A807CC5544 /* PPRootViewController.m */,
+				8E8DC23F871437D07ADE91DC /* PPScrollPage.h */,
+				01C272EE680D70A922962DEC /* PPScrollPage.m */,
+				7147CE5BDB737BBB0175560E /* PPSettingsViewController.h */,
+				90AB5B10F3997FC4FE20213D /* PPSettingsViewController.m */,
+				94CAC1D756B6673DE05F8A31 /* PPTheme.h */,
+				B434F73EA30F8CB7EFD51614 /* PPTheme.m */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		9A35136EC037D932CE052567 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CFDE666ABB0B380626A8F44A /* libPongPopCore.a */,
+				8822854D55E0F3E8739F537F /* PongPop.app */,
+				DE14840FA504853238D68F23 /* PongPopAppTests.xctest */,
+				10C5254CC68AA7106ED574D7 /* PongPopTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BC6C4EE5E2E5A582518D6230 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				C2CDDD8AE6885A97ABA5B802 /* PPGameSession.h */,
+				8803F8A5D2A14E2F3CC96625 /* PPGameSession.m */,
+				A59EB3D753B3B65819714E03 /* PPGameTypes.h */,
+				C10B3D3F235379AB30C46024 /* PPTuning.h */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		C069CF00E99A3E7BAAF9D616 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				ED510630D33877ABDF8F10B4 /* PPGameRenderer.h */,
+				C280BE8761E7CDDB428F535D /* PPGameRenderer.m */,
+				C1D3023A0A331D24BEB1600B /* PPGameView.h */,
+				B0155CF6983581A795A1E3B6 /* PPGameView.m */,
+				9645F31CD7DB3CA5886F5683 /* PPGameViewController.h */,
+				05B80610403E18121DADB956 /* PPGameViewController.m */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		C1ECC754754F3D1970FE1B92 /* PongPop */ = {
+			isa = PBXGroup;
+			children = (
+				6AB3DD87AFE2BC609DC19B95 /* App */,
+				2C68F920354EDCCC4B144A6C /* Audio */,
+				C069CF00E99A3E7BAAF9D616 /* Game */,
+				C6ADA0D93584D32BD06296DC /* Input */,
+				CB4A88F9DC5974D722A1CDD4 /* Resources */,
+				8D9AEBD38ED50B2F79834BAA /* UI */,
+			);
+			path = PongPop;
+			sourceTree = "<group>";
+		};
+		C6ADA0D93584D32BD06296DC /* Input */ = {
+			isa = PBXGroup;
+			children = (
+				87B19169FCD8DA5EDE8897C8 /* PPCameraHandTracker.h */,
+				73FFB2F894BEF0057F3C8B0B /* PPCameraHandTracker.m */,
+				3FA004D03ED208B02B6896D8 /* PPInputManager.h */,
+				BA63888E6CE4453D567DA3F4 /* PPInputManager.m */,
+			);
+			path = Input;
+			sourceTree = "<group>";
+		};
+		CB4A88F9DC5974D722A1CDD4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				49060FBB6205DFF66457D264 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D5B521616B5A24C3B13E54B2 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				E07E524D840CD169082A8A0E /* PPAudioCore.h */,
+				E59E392A8026967522917043 /* PPAudioCore.m */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		FA99B98F9D091935A8B58FEB /* PongPopTests */ = {
+			isa = PBXGroup;
+			children = (
+				42ED7437119EC104F6EFDF48 /* PPAppStoreTests.m */,
+				9594FEABEFABC3FB5EF4619E /* PPAudioCoreTests.m */,
+				A220E3DA953ABFD548B09128 /* PPBlitzSessionTests.m */,
+				51BA1690B1D227E2F6B709D1 /* PPBreakoutRulesTests.m */,
+				29C358B9A531F9D58FBC02C6 /* PPBreakoutSessionTests.m */,
+				8A2E7E29987672152A86E1DA /* PPClassicSessionTests.m */,
+				DEF6A8068D403573F38E6523 /* PPGameSessionTestSupport.h */,
+				FD53424C94C7A19C25669E36 /* PPInputMathTests.m */,
+				902C9E5BEEE7EFE9404964C3 /* PPSessionCoreTests.m */,
+				D7A43181BD5BB9C868FC5932 /* PPSmokeTests.m */,
+				01685E93B1109DC7956BE752 /* PPViewportTests.m */,
+			);
+			path = PongPopTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		13632D857731A778056ED898 /* PongPopAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1758735EE239B0C5BFABCB49 /* Build configuration list for PBXNativeTarget "PongPopAppTests" */;
+			buildPhases = (
+				926EE478F59AA4B89D02866F /* Sources */,
+				8441D22A3928AAA79CC50F80 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				67C7C6F438E4A1578D049BF4 /* PBXTargetDependency */,
+			);
+			name = PongPopAppTests;
+			packageProductDependencies = (
+			);
+			productName = PongPopAppTests;
+			productReference = DE14840FA504853238D68F23 /* PongPopAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		143595704E1E97885179A958 /* PongPopCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0EF8ED382D97ACB521C0774 /* Build configuration list for PBXNativeTarget "PongPopCore" */;
+			buildPhases = (
+				84F7DEFC2C7C87DF91B18370 /* CopyFiles */,
+				E886E6FEA4F1DA76825D1E16 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PongPopCore;
+			packageProductDependencies = (
+			);
+			productName = PongPopCore;
+			productReference = CFDE666ABB0B380626A8F44A /* libPongPopCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		2A16F640F2BCDBD9897C3871 /* PongPopTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1AECAEECC0F2C3646709BF6 /* Build configuration list for PBXNativeTarget "PongPopTests" */;
+			buildPhases = (
+				26EAFB36FDC78BBEA72A0F7F /* Sources */,
+				1604485BA0572183675894C4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB4481E2480A9B6407B91928 /* PBXTargetDependency */,
+			);
+			name = PongPopTests;
+			packageProductDependencies = (
+			);
+			productName = PongPopTests;
+			productReference = 10C5254CC68AA7106ED574D7 /* PongPopTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		600040FB6D19BABC103B7BDD /* PongPop */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2612F41DECFC2DABAEBAB61 /* Build configuration list for PBXNativeTarget "PongPop" */;
+			buildPhases = (
+				BEF50A7DFF4EC65B503ED908 /* Sources */,
+				CA56F9F25CA6FE57BB744443 /* Resources */,
+				052297F1E416A9477EE524D6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3269CCA85AA58F7062FFD7DC /* PBXTargetDependency */,
+			);
+			name = PongPop;
+			packageProductDependencies = (
+			);
+			productName = PongPop;
+			productReference = 8822854D55E0F3E8739F537F /* PongPop.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E972ED2A8116482BF9C7931A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					13632D857731A778056ED898 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					2A16F640F2BCDBD9897C3871 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					600040FB6D19BABC103B7BDD = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 8C1FD278A0A8928F63BBFD64 /* Build configuration list for PBXProject "PongPop" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 178EE805C36655DCBFB61145;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9A35136EC037D932CE052567 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				143595704E1E97885179A958 /* PongPopCore */,
+				600040FB6D19BABC103B7BDD /* PongPop */,
+				2A16F640F2BCDBD9897C3871 /* PongPopTests */,
+				13632D857731A778056ED898 /* PongPopAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CA56F9F25CA6FE57BB744443 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D1E212F7597AC5BF123CB46 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		26EAFB36FDC78BBEA72A0F7F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33AAA400CFD826163BFD154D /* PPAppStoreTests.m in Sources */,
+				42CF8ECD0E3389A93129C302 /* PPAudioCoreTests.m in Sources */,
+				2F0A6F1075285FE4B7D8C4F0 /* PPBlitzSessionTests.m in Sources */,
+				8914D83AB89821ABEABB744D /* PPBreakoutRulesTests.m in Sources */,
+				121AD38E291D017B4E3F34DB /* PPBreakoutSessionTests.m in Sources */,
+				4E2108AE5ED9F09D8CFE2944 /* PPClassicSessionTests.m in Sources */,
+				F595D317617BD255BCBD9B48 /* PPInputMathTests.m in Sources */,
+				C3B4608D3858291E28CB658C /* PPSessionCoreTests.m in Sources */,
+				1E40D704DBB8BC8DB326F587 /* PPSmokeTests.m in Sources */,
+				C682825C6AC8C77063E5A062 /* PPViewportTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		926EE478F59AA4B89D02866F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A4ED1DE56F356665F4D80EA /* PPAppShellTests.m in Sources */,
+				7BC15DB3CFA948B2AB0B707E /* PPAppTestSupport.m in Sources */,
+				40CAA7AAB775AE798E4178F8 /* PPCameraSetupViewControllerTests.m in Sources */,
+				6ACC2E3408DBBE93DFD5480F /* PPGameViewControllerTests.m in Sources */,
+				213F38A4B89F670F1738EFA3 /* PPHighScoresViewControllerTests.m in Sources */,
+				5AA94D2A495B00FEDF776FDE /* PPHomeViewControllerTests.m in Sources */,
+				142BAE9F93F0410C27A29349 /* PPHowToViewControllerTests.m in Sources */,
+				215FBECB1D58C0A852593036 /* PPRootViewControllerTests.m in Sources */,
+				6884C75CAE996A2B799AF135 /* PPSettingsViewControllerTests.m in Sources */,
+				202F29D459EBAA3DECEFA9A2 /* PPSmokeAppTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEF50A7DFF4EC65B503ED908 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FC232ED7103DE087DC4A76D /* PPAppDelegate.m in Sources */,
+				D9AD78CC3D573AB5EEB07B37 /* PPAudioEngine.m in Sources */,
+				1C3B6866C297838DC1568E0F /* PPCameraHandTracker.m in Sources */,
+				01125D22F8E05DA108C38317 /* PPCameraSetupViewController.m in Sources */,
+				AB22C9A30154CD59009B4E44 /* PPControls.m in Sources */,
+				0858A7480275A76E635EAB7D /* PPDebugSnapshotter.m in Sources */,
+				8FEA70D7E8317053EFBBC4C1 /* PPGameChrome.m in Sources */,
+				E0757B15C5E22D6C67CCC7BA /* PPGameRenderer.m in Sources */,
+				5490EB91CBE09B57CCC3E617 /* PPGameView.m in Sources */,
+				ADB3622333F29563C111B8BC /* PPGameViewController.m in Sources */,
+				BAE4E04BF0762094DFC77C81 /* PPHighScoresViewController.m in Sources */,
+				2B2F872B2B492DA0FC055F81 /* PPHomeViewController.m in Sources */,
+				ABE66B8626B35DDD4A96754D /* PPHowToViewController.m in Sources */,
+				ECB2AF8248CB46BA86627265 /* PPInputManager.m in Sources */,
+				904A5520243C72F68BF48992 /* PPMainMenu.m in Sources */,
+				8992973A1190A7F4E4026555 /* PPMainWindowController.m in Sources */,
+				F4E7C7B0EDE5CD4D27B4CCC7 /* PPRootViewController.m in Sources */,
+				4E2903A86446A729C533E913 /* PPScrollPage.m in Sources */,
+				98E9FFD3E8604999763D2943 /* PPSettingsViewController.m in Sources */,
+				31641D255E92E70D2E0988A9 /* PPTheme.m in Sources */,
+				B76FE1A735F6C004BE8D4F1E /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E886E6FEA4F1DA76825D1E16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15F7007D8D699E6A0F233A41 /* PPAppStore.m in Sources */,
+				2D9A17E2FBDF8A2B7FE056D2 /* PPAudioCore.m in Sources */,
+				A9E65A35125B6EAE45A0FB33 /* PPGameSession.m in Sources */,
+				4B41A3AA77ECC7AECD983311 /* PPInputMath.m in Sources */,
+				4A9CCFE5F80CBEB6BB705503 /* PPViewport.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3269CCA85AA58F7062FFD7DC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 143595704E1E97885179A958 /* PongPopCore */;
+			targetProxy = DE69AEE81B6C6D93EDB61AC5 /* PBXContainerItemProxy */;
+		};
+		67C7C6F438E4A1578D049BF4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 600040FB6D19BABC103B7BDD /* PongPop */;
+			targetProxy = 74D072F5C5A677031C0BF3EC /* PBXContainerItemProxy */;
+		};
+		DB4481E2480A9B6407B91928 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 143595704E1E97885179A958 /* PongPopCore */;
+			targetProxy = 962D7EFCC01A97DBA06BB867 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05B1C449F638766529D838E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/PongPopCore/Game",
+					"$(SRCROOT)/PongPopCore/Input",
+					"$(SRCROOT)/PongPopCore/Audio",
+					"$(SRCROOT)/PongPopCore/Services",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pongpop.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		0CA341FB9EFA2ABA506810CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PongPop/Resources/PongPop.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/PongPopCore/Game",
+					"$(SRCROOT)/PongPopCore/Input",
+					"$(SRCROOT)/PongPopCore/Audio",
+					"$(SRCROOT)/PongPopCore/Services",
+				);
+				INFOPLIST_FILE = PongPop/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pongpop.game;
+				PRODUCT_NAME = PongPop;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		2C61DD6399386901B69CDA19 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = NO;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = NO;
+				GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		541D0AED46810CAE45B0A3E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/PongPopCore/Game",
+					"$(SRCROOT)/PongPopCore/Input",
+					"$(SRCROOT)/PongPopCore/Audio",
+					"$(SRCROOT)/PongPopCore/Services",
+					"$(SRCROOT)/PongPop/App",
+					"$(SRCROOT)/PongPop/UI",
+					"$(SRCROOT)/PongPop/Game",
+					"$(SRCROOT)/PongPop/Input",
+					"$(SRCROOT)/PongPop/Audio",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pongpop.apptests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PongPop.app/Contents/MacOS/PongPop";
+			};
+			name = Release;
+		};
+		5B468E50B3C9A25B1F973B5B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/PongPopCore/Game",
+					"$(SRCROOT)/PongPopCore/Input",
+					"$(SRCROOT)/PongPopCore/Audio",
+					"$(SRCROOT)/PongPopCore/Services",
+					"$(SRCROOT)/PongPop/App",
+					"$(SRCROOT)/PongPop/UI",
+					"$(SRCROOT)/PongPop/Game",
+					"$(SRCROOT)/PongPop/Input",
+					"$(SRCROOT)/PongPop/Audio",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pongpop.apptests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PongPop.app/Contents/MacOS/PongPop";
+			};
+			name = Debug;
+		};
+		A55E2F58A702CD587B820F58 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/PongPopCore/Game",
+					"$(SRCROOT)/PongPopCore/Input",
+					"$(SRCROOT)/PongPopCore/Audio",
+					"$(SRCROOT)/PongPopCore/Services",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					CoreGraphics,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pongpop.core;
+				PRODUCT_NAME = PongPopCore;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		C10B0A4A19D275A880F8EB6D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/PongPopCore/Game",
+					"$(SRCROOT)/PongPopCore/Input",
+					"$(SRCROOT)/PongPopCore/Audio",
+					"$(SRCROOT)/PongPopCore/Services",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					CoreGraphics,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pongpop.core;
+				PRODUCT_NAME = PongPopCore;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		D99FECB2CFE71E2FDBBABC3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = NO;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = NO;
+				GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E14667352B5E46ED9AEBCA62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PongPop/Resources/PongPop.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/PongPopCore/Game",
+					"$(SRCROOT)/PongPopCore/Input",
+					"$(SRCROOT)/PongPopCore/Audio",
+					"$(SRCROOT)/PongPopCore/Services",
+				);
+				INFOPLIST_FILE = PongPop/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pongpop.game;
+				PRODUCT_NAME = PongPop;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E4046AFEEF0C2B955EE2AFC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/PongPopCore/Game",
+					"$(SRCROOT)/PongPopCore/Input",
+					"$(SRCROOT)/PongPopCore/Audio",
+					"$(SRCROOT)/PongPopCore/Services",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pongpop.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1758735EE239B0C5BFABCB49 /* Build configuration list for PBXNativeTarget "PongPopAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B468E50B3C9A25B1F973B5B /* Debug */,
+				541D0AED46810CAE45B0A3E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8C1FD278A0A8928F63BBFD64 /* Build configuration list for PBXProject "PongPop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D99FECB2CFE71E2FDBBABC3A /* Debug */,
+				2C61DD6399386901B69CDA19 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A0EF8ED382D97ACB521C0774 /* Build configuration list for PBXNativeTarget "PongPopCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A55E2F58A702CD587B820F58 /* Debug */,
+				C10B0A4A19D275A880F8EB6D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C1AECAEECC0F2C3646709BF6 /* Build configuration list for PBXNativeTarget "PongPopTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4046AFEEF0C2B955EE2AFC5 /* Debug */,
+				05B1C449F638766529D838E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F2612F41DECFC2DABAEBAB61 /* Build configuration list for PBXNativeTarget "PongPop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CA341FB9EFA2ABA506810CA /* Debug */,
+				E14667352B5E46ED9AEBCA62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E972ED2A8116482BF9C7931A /* Project object */;
+}

@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Xcode per-user state and build debris
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcresult
+DerivedData/
+
+# Build output from `xcodebuild -derivedDataPath build`.
+# The DEBUG snapshot tour's reference captures in build/snapshots/ stay trackable.
+/build/*
+!/build/snapshots/
+
+# Compiler/linker intermediates and coverage data
+*.o
+*.a
+*.d
+*.gcda
+*.gcno
+*.gcov
+*.profdata
+*.profraw
+compile_commands.json
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+.config
