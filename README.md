@@ -2,6 +2,8 @@
 
 A neon-arcade Pong game for macOS, built entirely in Objective-C with ARC and AppKit. Pong Pop packs three modes (Classic Pong, Brick Breaker and Blitz), three solo control sources (Keyboard, Mouse and Camera whole-hand tracking) and a fully procedural synthwave soundtrack and sound effects — with no third-party libraries, no bundled audio or image assets and no network access.
 
+![PongPop](preview.png)
+
 - **Platform:** macOS 14.0 or later (developed and verified on macOS 27.2.1 / Xcode 27.3)
 - **Language:** 100% Objective-C app and test code plus a small C DSP core; no Swift app/test code, storyboards or XIBs (`Tools/generate_icon.swift` is an optional dev-time icon generator)
 - **Bundle ID:** `com.pongpop.game` · Version 1.0 (1)
