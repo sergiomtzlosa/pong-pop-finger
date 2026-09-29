@@ -231,12 +231,7 @@ static void PPPullStereo(PPAudioCore *core, BOOL music, AudioBufferList *abl, AV
 }
 
 - (BOOL)connectNode:(AVAudioNode *)source to:(AVAudioNode *)destination format:(AVAudioFormat *)format {
-    // macOS 27 added an error-returning variant; keep the deployment target at
-    // macOS 14 by using the classic call on older systems.
-    if (@available(macOS 27.0, *)) {
-        NSError *error = nil;
-        return [_engine connect:source to:destination format:format error:&error];
-    }
+    // The error-returning variant doesn't exist yet; use the classic call.
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Wdeprecated-declarations"
     [_engine connect:source to:destination format:format];
